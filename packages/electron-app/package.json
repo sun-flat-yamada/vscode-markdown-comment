@@ -19,13 +19,13 @@
     "@markdown-comment/core": "*"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
-    "concurrently": "^10.0.7",
-    "electron": "^45.3.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
+    "electron": "^45.7.0",
     "electron-builder": "^26.18.0",
     "playwright-electron": "^0.5.0",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "tree-kill": "^1.2.2",
     "typescript": "^7.0.2"
   },
