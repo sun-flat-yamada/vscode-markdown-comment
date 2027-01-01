@@ -5,6 +5,25 @@ updates:
     schedule:
       interval: "weekly"
     groups:
-      dependencies:
+      sass:
+        patterns:
+          - "sass"
+          - "sass-loader"
+      minor-and-patch:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "sass"
+          - "sass-loader"
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
         patterns:
           - "*"
